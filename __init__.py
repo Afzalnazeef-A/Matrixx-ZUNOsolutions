@@ -1,1 +1,1 @@
-"""WebSocket connection management package."""
+"""MATRIXX Backend Test Suite."""
