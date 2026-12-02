@@ -1,1 +1,1 @@
-"""MATRIXX API route modules."""
+"""WebSocket connection management package."""
